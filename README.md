@@ -33,7 +33,9 @@ The browser-based interface allows supply chain participants to manage product b
 
 Transactions are signed and confirmed through MetaMask before being submitted to the Ethereum Sepolia network.
 
-<p align="center">   <img src="./docs/screenshots/activity.png" width="90%"  alt="MetaMask - Blockchain Transaction Activity" /> </p>
+<p align="center">
+  <img src="./docs/screenshots/activity.png" height="450" alt="MetaMask - Blockchain Transaction Activity" />
+</p>
 
 ## Key Features
 
