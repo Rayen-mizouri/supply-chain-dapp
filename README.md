@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Hardhat-3-FFF100?logo=hardhat&logoColor=000" alt="Hardhat 3" />
   <img src="https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum&logoColor=white" alt="Ethereum Sepolia" />
   <img src="https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Wallet-MetaMask-F6851B?logo= metamask&logoColor=white" alt="MetaMask" />
+  <img src="https://img.shields.io/badge/MetaMask-F6851B?style=flat&logo=metamask&logoColor=white" alt="MetaMask" />
 </p>
 
 ## Overview
