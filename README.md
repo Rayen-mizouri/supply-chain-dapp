@@ -1,18 +1,8 @@
 # SupplyChain DApp
 
-<p align="center">
-  <strong>Blockchain-Based Supply Chain Traceability</strong>
-  <br />
-  A decentralized application for registering product batches and tracking their lifecycle on Ethereum.
-</p>
+\<p align="center">   \<strong>Blockchain-Based Supply Chain Traceability\</strong>   \<br />   A decentralized application for registering product batches and tracking their lifecycle on Ethereum. \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Solidity-0.8.x-363636?logo=solidity" alt="Solidity" />
-  <img src="https://img.shields.io/badge/Hardhat-3-FFF100?logo=hardhat&logoColor=000" alt="Hardhat 3" />
-  <img src="https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum&logoColor=white" alt="Ethereum Sepolia" />
-  <img src="https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/MetaMask-F6851B?style=flat&logo=metamask&logoColor=white" alt="MetaMask" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Solidity-0.8.x-363636?logo=solidity](https://img.shields.io/badge/Solidity-0.8.x-363636?logo=solidity)" alt="Solidity" />   \<img src="[https://img.shields.io/badge/Hardhat-3-FFF100?logo=hardhat&logoColor=000](https://img.shields.io/badge/Hardhat-3-FFF100?logo=hardhat\&logoColor=000)" alt="Hardhat 3" />   \<img src="[https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum&logoColor=white](https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum\&logoColor=white)" alt="Ethereum Sepolia" />   \<img src="[https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?logo=javascript&logoColor=222](https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?logo=javascript\&logoColor=222)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/MetaMask-F6851B?style=flat&logo=metamask&logoColor=white](https://img.shields.io/badge/MetaMask-F6851B?style=flat\&logo=metamask\&logoColor=white)" alt="MetaMask" /> \</p>
 
 ## Overview
 
@@ -21,6 +11,22 @@ SupplyChain DApp is an educational blockchain application that demonstrates how 
 The application allows authorized participants to register a product batch, record each stage of its lifecycle, and consult its history. Role-based permissions and predefined status transitions are enforced by the Solidity smart contract.
 
 The project combines a browser-based Web3 interface with a Hardhat development and testing environment.
+
+## 📸 Application Screenshots
+
+🌐 Web Application Interface
+
+The browser-based interface allows supply chain participants to manage product batches, assign roles, and record lifecycle operations.
+
+<p align="center"><img src="./docs/screenshots/web_interface1.png" width="90%" alt="Supply Chain DApp - Main Interface" /> </p>
+<p align="center"><img src="./docs/screenshots/web_interface2.png" width="90%" alt="Supply Chain DApp - Supply Chain Management" />
+</p>
+
+⛓️ Blockchain Transaction Activity
+
+Transactions are signed and confirmed through MetaMask before being submitted to the Ethereum Sepolia network.
+
+<p align="center">   <img src="./docs/screenshots/transaction.png" width="90%" alt="MetaMask - Blockchain Transaction Activity" /> </p>
 
 ## Key Features
 
@@ -59,15 +65,15 @@ Every lifecycle operation is submitted to the smart contract. The contract check
 
 ## Architecture
 
-| Component | Responsibility |
-|---|---|
+| Component               | Responsibility                                                                    |
+| ----------------------- | --------------------------------------------------------------------------------- |
 | Solidity smart contract | Stores batch data, participant roles, lifecycle status, and traceability history. |
-| Ethereum network | Executes the smart contract and records transactions. |
-| MetaMask | Connects the user's wallet and signs transactions. |
-| Ethers.js | Connects the frontend to the Ethereum provider and deployed contract. |
-| HTML, CSS, JavaScript | Provides the browser-based application interface. |
-| Hardhat 3 | Supports contract development, compilation, and automated testing. |
-| Sepolia | Public Ethereum test network used for deployment and interaction. |
+| Ethereum network        | Executes the smart contract and records transactions.                             |
+| MetaMask                | Connects the user's wallet and signs transactions.                                |
+| Ethers.js               | Connects the frontend to the Ethereum provider and deployed contract.             |
+| HTML, CSS, JavaScript   | Provides the browser-based application interface.                                 |
+| Hardhat 3               | Supports contract development, compilation, and automated testing.                |
+| Sepolia                 | Public Ethereum test network used for deployment and interaction.                 |
 
 ## Technology Stack
 
@@ -169,24 +175,24 @@ Opening the HTML file directly with a `file://` URL is not recommended because t
 
 The contract uses the following role identifiers:
 
-| Role ID | Role | Permissions |
-|---:|---|---|
-| 0 | None | No assigned participant permissions. |
-| 1 | Supplier | Create product batches. |
-| 2 | Manufacturer | Record the processing stage. |
-| 3 | Carrier | Record the transportation stage. |
-| 4 | Distributor | Confirm delivery. |
+| Role ID | Role         | Permissions                          |
+| ------: | ------------ | ------------------------------------ |
+|       0 | None         | No assigned participant permissions. |
+|       1 | Supplier     | Create product batches.              |
+|       2 | Manufacturer | Record the processing stage.         |
+|       3 | Carrier      | Record the transportation stage.     |
+|       4 | Distributor  | Confirm delivery.                    |
 
 The contract deployer is initialized as the owner and Supplier. Only the owner can assign participant roles.
 
 ## Batch Lifecycle
 
-| Status ID | Status | Authorized participant | Operation |
-|---:|---|---|---|
-| 0 | Created | Supplier | Register a new batch. |
-| 1 | Processed | Manufacturer | Record product processing. |
-| 2 | InTransit | Carrier | Record shipment. |
-| 3 | Delivered | Distributor | Confirm delivery. |
+| Status ID | Status    | Authorized participant | Operation                  |
+| --------: | --------- | ---------------------- | -------------------------- |
+|         0 | Created   | Supplier               | Register a new batch.      |
+|         1 | Processed | Manufacturer           | Record product processing. |
+|         2 | InTransit | Carrier                | Record shipment.           |
+|         3 | Delivered | Distributor            | Confirm delivery.          |
 
 The contract enforces the expected order:
 
@@ -226,13 +232,13 @@ npx hardhat test mocha
 
 The `docs/` directory contains the project's technical documentation:
 
-| Document | Description |
-|---|---|
-| [Industrial Architecture](docs/14-industrial-architecture.md) | Proposed architecture for an industrial-scale solution. |
-| [Limitations and Precautions](docs/15-limitations-and-precautions.md) | Current prototype limitations and deployment precautions. |
-| [Official Resources](docs/16-official-resources.md) | Official documentation and development resources. |
-| [Expected Final Result](docs/17-expected-final-result.md) | Expected capabilities and final workflow. |
-| [Project Evaluation](docs/18-project-evaluation.md) | Evaluation indicators, test scenarios, and measurement procedures. |
+| Document                                                              | Description                                                        |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Industrial Architecture](docs/14-industrial-architecture.md)         | Proposed architecture for an industrial-scale solution.            |
+| [Limitations and Precautions](docs/15-limitations-and-precautions.md) | Current prototype limitations and deployment precautions.          |
+| [Official Resources](docs/16-official-resources.md)                   | Official documentation and development resources.                  |
+| [Expected Final Result](docs/17-expected-final-result.md)             | Expected capabilities and final workflow.                          |
+| [Project Evaluation](docs/18-project-evaluation.md)                   | Evaluation indicators, test scenarios, and measurement procedures. |
 
 ## Important Security Notes
 
@@ -283,6 +289,6 @@ The prototype can be extended into a more complete decentralized application thr
 
 ---
 
-<p align="center">
-  Developed as an educational project exploring Ethereum smart contracts and supply chain traceability.
-</p>
+\<p align="center">
+&#x20; Developed as an educational project exploring Ethereum smart contracts and supply chain traceability.
+\</p>
