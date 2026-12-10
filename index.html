@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SupplyChain | Ethereum Traceability</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="brand">⛓ SupplyChain</div><div id="connection" class="pill">Wallet not connected</div></header>
+<main>
+  <section class="hero"><p class="eyebrow">ETHEREUM · SEPOLIA TESTNET</p><h1>Logistics traceability</h1><p>Register products, record each supply-chain stage, and verify the on-chain history.</p>
+  <div class="actions"><button id="connect" class="primary">Connect MetaMask</button><span id="account" class="muted">No account connected</span></div>
+  <p id="network" class="muted"></p></section>
+  <section class="grid">
+    <article class="panel"><h2>Find a lot</h2><label for="lotId">Lot ID</label><input id="lotId" type="number" min="1" value="1"><button id="lookup">View lot and history</button><div id="lotResult" class="result muted">Lot information will appear here.</div></article>
+    <article class="panel"><h2>Create a lot</h2><label for="productName">Product name</label><input id="productName" placeholder="Olive oil"><label for="quantity">Quantity</label><input id="quantity" type="number" min="1" placeholder="1000"><label for="unit">Unit</label><input id="unit" placeholder="litres"><label for="origin">Origin</label><input id="origin" placeholder="Sfax, Tunisia"><button id="createLot" class="primary">Create lot</button></article>
+    <article class="panel"><h2>Record a stage</h2><label for="stepLotId">Lot ID</label><input id="stepLotId" type="number" min="1" value="1"><label for="stepStatus">New status</label><select id="stepStatus"><option value="1">Processed</option><option value="2">In transit</option><option value="3">Delivered</option></select><label for="description">Description</label><input id="description" placeholder="Quality inspection completed"><label for="location">Location</label><input id="location" placeholder="Tunis, Tunisia"><button id="recordStep">Record stage</button><p class="hint">The connected wallet must have the role required for the selected transition.</p></article>
+    <article class="panel"><h2>Assign a role</h2><label for="actor">Actor wallet address</label><input id="actor" placeholder="0x..."><label for="role">Role</label><select id="role"><option value="1">Supplier</option><option value="2">Manufacturer</option><option value="3">Carrier</option><option value="4">Distributor</option></select><button id="assignRole">Assign role (owner only)</button></article>
+  </section>
+  <section class="panel status-panel"><h2>Activity</h2><p id="message" role="status" aria-live="polite">Connect MetaMask on Sepolia to begin.</p></section>
+  <footer>Prototype for educational use · Sepolia test ETH only</footer>
+</main>
+</body></html>
