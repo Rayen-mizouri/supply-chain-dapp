@@ -1,9 +1,16 @@
 # SupplyChain DApp
 
-\<p align="center">   \<strong>Blockchain-Based Supply Chain Traceability\</strong>   \<br />   A decentralized application for registering product batches and tracking their lifecycle on Ethereum. \</p>
+**Blockchain-Based Supply Chain Traceability**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Solidity-0.8.x-363636?logo=solidity](https://img.shields.io/badge/Solidity-0.8.x-363636?logo=solidity)" alt="Solidity" />   \<img src="[https://img.shields.io/badge/Hardhat-3-FFF100?logo=hardhat&logoColor=000](https://img.shields.io/badge/Hardhat-3-FFF100?logo=hardhat\&logoColor=000)" alt="Hardhat 3" />   \<img src="[https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum&logoColor=white](https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum\&logoColor=white)" alt="Ethereum Sepolia" />   \<img src="[https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?logo=javascript&logoColor=222](https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?logo=javascript\&logoColor=222)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/MetaMask-F6851B?style=flat&logo=metamask&logoColor=white](https://img.shields.io/badge/MetaMask-F6851B?style=flat\&logo=metamask\&logoColor=white)" alt="MetaMask" /> \</p>
+A decentralized application for registering product batches and tracking their lifecycle on Ethereum.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Solidity-0.8.x-363636?logo=solidity" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Hardhat-3-FFF100?logo=hardhat&logoColor=000" alt="Hardhat 3" />
+  <img src="https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum&logoColor=white" alt="Ethereum Sepolia" />
+  <img src="https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/MetaMask-F6851B?style=flat&logo=metamask&logoColor=white" alt="MetaMask" />
+</p>
 ## Overview
 
 SupplyChain DApp is an educational blockchain application that demonstrates how Ethereum smart contracts can provide transparent and verifiable product traceability across a supply chain.
