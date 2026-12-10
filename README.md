@@ -246,16 +246,34 @@ The `docs/` directory contains the project's technical documentation:
 
 For more details, see [Limitations and Precautions](docs/15-limitations-and-precautions.md).
 
+## Final Result
+
+The project provides an educational prototype for blockchain-based supply chain traceability using Solidity and Ethereum.
+
+The expected final capabilities of the prototype include:
+
+- **Product batch creation:** register goods with their product information, quantity, unit, and origin.
+- **Participant management:** assign roles to supply chain actors and enforce role-based permissions.
+- **Lifecycle recording:** record product transformation, transportation, and delivery.
+- **Transition validation:** prevent unauthorized operations and invalid lifecycle transitions.
+- **Traceability history:** consult batch information and its recorded history on the blockchain.
+- **Remix interaction:** compile, deploy, and interact with the smart contract through Remix.
+- **Web3 interaction:** connect a browser-based interface to the contract using MetaMask and Ethers.js.
+- **Sepolia preparation:** configure the application and contract for interaction with the Ethereum Sepolia test network.
+- **Testing and evaluation:** organize automated tests and define indicators for evaluating the prototype.
+
+Together, these capabilities demonstrate how smart contracts can provide a transparent and verifiable record of supply chain operations.
+
 ## Future Improvements
 
-Potential extensions include:
+The prototype can be extended into a more complete decentralized application through:
 
-- QR-code-based batch identification.
-- A visual dashboard for supply chain monitoring.
-- Document upload and off-chain storage with on-chain integrity references.
-- Richer event-based history and analytics.
-- Integration with ERP, IoT, and logistics systems.
-- Expanded security, performance, and usability testing.
+- **Interactive dashboard:** provide an overview of batches, participants, and lifecycle statuses.
+- **QR-code traceability:** generate a unique QR code for each product batch.
+- **Visual history:** display each batch's lifecycle as a chronological timeline.
+- **Document management:** support document upload and off-chain storage with on-chain integrity references.
+- **Automated testing:** expand test coverage for security, performance, and edge cases.
+- **External integrations:** connect the application to ERP, IoT, and logistics systems.
 
 ## Author
 
